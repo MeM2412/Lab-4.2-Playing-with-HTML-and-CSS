@@ -1,0 +1,51 @@
+@import "https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css";
+
+html {
+    background-color: lightblue;
+    font-family: verdana;
+    font-size: 20px;
+}
+
+/* Styled anchor tags to replace the default browser links */
+a {
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #003d82;
+}
+
+/* Flexbox styling for the navigation bar */
+.navbar {
+    display: flex;
+    gap: 30px;
+    margin: 20px 0 20px 20px;
+}
+
+/* Styled main container for readability */
+.content-container {
+    background-color: white;
+    max-width: 800px;
+    margin: 20px auto; 
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 30px;
+    font-weight: bolder;
+    /* Removed background-color: lightblue; */
+}
+
+p {
+    margin-top: 10px;
+    line-height: 1.6;
+    /* Removed background-color: lightblue; */
+    /* Removed margin-left: 15px; to align cleanly inside the new container */
+}
